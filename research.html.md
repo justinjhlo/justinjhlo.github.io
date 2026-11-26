@@ -245,7 +245,7 @@ International Symposium on Monolingual and Bilingual Speech 2019, Chania, Greece
 [Abstract](publication/abstract/2019-iafpa-ltfd.pdf){.btn .btn-outline-primary .mx-1 target="_blank"}[Poster](publication/poster/2019-iafpa-ltfd.pdf){.btn .btn-outline-info target="_blank"}
 
 ### 2018
-#### One population, two langauges: How does language choice affect /s/peaker di/s/crimination?
+#### One population, two languages: How does language choice affect /s/peaker di/s/crimination?
 **Justin J. H. Lo**  
 27th Annual Conference of the International Association for Forensic Phonetics and Acoustics (IAFPA), Huddersfield, UK, 29 July–1 August
 
